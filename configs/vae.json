@@ -1,0 +1,2 @@
+{"objective": "vae", "selection": "data/kitchen.jsonl.gz",
+ "dec_dim": 512, "dec_depth": 8, "dec_heads": 8, "dec_tokens": 16}

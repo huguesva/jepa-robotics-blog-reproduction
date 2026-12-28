@@ -1,0 +1,3 @@
+{"selection": "data/droid.jsonl.gz", "size": "small",
+ "init_from": "dino-vits16", "init_revision": "abe3b354cb6a9b6f146096b14a4a9d7eecbcb4bd",
+ "enc_freeze_steps": 5000, "milestones": [0, 5000, 10000, 30000]}
